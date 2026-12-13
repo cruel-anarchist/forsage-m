@@ -1,190 +1,304 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Forsage-M</title>
-  <link rel="icon" href="assets/img/favicon.ico">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css" />
-</head>
-<body>
-
-  <!-- Hero -->
-  <header>
-    <div class="header-content">
-      <h1>Профессиональный сервис BMW & MINI в Москве</h1>
-      <p>Оригинальные запчасти • Гарантия • Быстрый ремонт</p>
-      <a href="#reserve" class="btn-primary">Записаться онлайн</a>
-    <br><img src="assets/img/good_place.png" style="width:200px; margin-top:20px;" alt="Хорошее место 2026">
-    </div>
-  </header>
-
-  <main>
-    <!-- сетка для «О компании» и «Контакты» -->
-    <div class="company-contacts-wrapper">
-      <!-- О компании -->
-      <section id="about">
-        <h2>О компании</h2>
-        <p><strong>Форсаж-М</strong> — это специализированный автосервис для владельцев автомобилей <strong>BMW</strong> и <strong>MINI</strong> в Москве. Мы гордимся тем, что предлагаем <em>премиальный уровень обслуживания</em>, соответствующий высоким стандартам немецких брендов.</p>
-      
-        <p>Наши специалисты имеют <strong>многолетний опыт</strong> работы с автомобилями BMW и MINI, проходят регулярное обучение и используют только профессиональное оборудование. Мы строго придерживаемся <em>регламентов производителей</em>, что позволяет сохранять надёжность, безопасность и заводские характеристики вашего автомобиля.</p>
-      
-        <p>Каждая выполненная работа сопровождается <strong>гарантией</strong>, а прозрачное ценообразование и <em>индивидуальный подход</em> к каждому клиенту — основа нашей философии.</p>
-      
-        <p><strong>Форсаж-М</strong> — это больше, чем просто сервис. Это <em>команда экспертов</em>, которая заботится о вашем автомобиле как о своём.</p>
-      </section>
-  
-      <!-- Контакты -->
-      <section id="contacts">
-        <h2>Контакты</h2>
-        <div class="contact-info">
-          <p>Почта: <a href="mailto:welcome@forsage-m.ru">welcome@forsage-m.ru</a></p>
-          <p>Телефон: <a href="tel:+74957276652">+7 (495) 727-66-52</a></p>
-        </div>
-        <div class="social-links">
-        <!-- VK -->
-        <a href="https://vk.com/forsage_m" target="_blank" style="width: 50px; height: 50px;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
-            <path fill="#1876d2" d="M24,4C13,4,4,13,4,24s9,20,20,20s20-9,20-20S35,4,24,4z"></path>
-            <path fill="#fff" d="M25.2,33.2c-9,0-14.1-6.1-14.3-16.4h4.5c0.1,7.5,3.5,10.7,6.1,11.3V16.8h4.2v6.5c2.6-0.3,5.3-3.2,6.2-6.5h4.2c-0.7,4-3.7,7-5.8,8.2c2.1,1,5.5,3.6,6.7,8.2h-4.7c-1-3.1-3.5-5.5-6.8-5.9v5.9H25.2z"></path>
-          </svg>
-        </a>
-      
-        <!-- WhatsApp -->
-        <a href="https://wa.me/79857276652" target="_blank" style="width: 50px; height: 50px;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
-            <path fill="#fff" d="M4.9,43.3l2.7-9.8C5.9,30.6,5,27.3,5,24C5,13.5,13.5,5,24,5c5.1,0,9.8,2,13.4,5.6C41,14.2,43,18.9,43,24c0,10.5-8.5,19-19,19c0,0,0,0,0,0h0c-3.2,0-6.3-0.8-9.1-2.3L4.9,43.3z"></path>
-            <path fill="#fff" d="M4.9,43.8c-0.1,0-0.3-0.1-0.4-0.1c-0.1-0.1-0.2-0.3-0.1-0.5L7,33.5c-1.6-2.9-2.5-6.2-2.5-9.6C4.5,13.2,13.3,4.5,24,4.5c5.2,0,10.1,2,13.8,5.7c3.7,3.7,5.7,8.6,5.7,13.8c0,10.7-8.7,19.5-19.5,19.5c-3.2,0-6.3-0.8-9.1-2.3L5,43.8C5,43.8,4.9,43.8,4.9,43.8z"></path>
-            <path fill="#cfd8dc" d="M24,5c5.1,0,9.8,2,13.4,5.6C41,14.2,43,18.9,43,24c0,10.5-8.5,19-19,19h0c-3.2,0-6.3-0.8-9.1-2.3L4.9,43.3l2.7-9.8C5.9,30.6,5,27.3,5,24C5,13.5,13.5,5,24,5 M24,43L24,43L24,43 M24,43L24,43L24,43 M24,4L24,4C13,4,4,13,4,24c0,3.4,0.8,6.7,2.5,9.6L3.9,43c-0.1,0.3,0,0.7,0.3,1c0.2,0.2,0.4,0.3,0.7,0.3c0.1,0,0.2,0,0.3,0l9.7-2.5c2.8,1.5,6,2.2,9.2,2.2c11,0,20-9,20-20c0-5.3-2.1-10.4-5.8-14.1C34.4,6.1,29.4,4,24,4L24,4z"></path>
-            <path fill="#40c351" d="M35.2,12.8c-3-3-6.9-4.6-11.2-4.6C15.3,8.2,8.2,15.3,8.2,24c0,3,0.8,5.9,2.4,8.4L11,33l-1.6,5.8l6-1.6l0.6,0.3c2.4,1.4,5.2,2.2,8,2.2h0c8.7,0,15.8-7.1,15.8-15.8C39.8,19.8,38.2,15.8,35.2,12.8z"></path>
-            <path fill="#fff" fill-rule="evenodd" d="M19.3,16c-0.4-0.8-0.7-0.8-1.1-0.8c-0.3,0-0.6,0-0.9,0s-0.8,0.1-1.3,0.6c-0.4,0.5-1.7,1.6-1.7,4s1.7,4.6,1.9,4.9s3.3,5.3,8.1,7.2c4,1.6,4.8,1.3,5.7,1.2c0.9-0.1,2.8-1.1,3.2-2.3c0.4-1.1,0.4-2.1,0.3-2.3c-0.1-0.2-0.4-0.3-0.9-0.6s-2.8-1.4-3.2-1.5c-0.4-0.2-0.8-0.2-1.1,0.2c-0.3,0.5-1.2,1.5-1.5,1.9c-0.3,0.3-0.6,0.4-1,0.1c-0.5-0.2-2-0.7-3.8-2.4c-1.4-1.3-2.4-2.8-2.6-3.3c-0.3-0.5,0-0.7,0.2-1c0.2-0.2,0.5-0.6,0.7-0.8c0.2-0.3,0.3-0.5,0.5-0.8c0.2-0.3,0.1-0.6,0-0.8C20.6,19.3,19.7,17,19.3,16z" clip-rule="evenodd"></path>
-          </svg>
-        </a>
-      
-        <!-- Telegram -->
-        <a href="https://t.me/sto_forsage_m" target="_blank" style="width: 50px; height: 50px;">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
-            <path fill="#29b6f6" d="M24,4C13,4,4,13,4,24s9,20,20,20s20-9,20-20S35,4,24,4z"></path>
-            <path fill="#fff" d="M34,15l-3.7,19.1c0,0-0.2,0.9-1.2,0.9c-0.6,0-0.9-0.3-0.9-0.3L20,28l-4-2l-5.1-1.4c0,0-0.9-0.3-0.9-1c0-0.6,0.9-0.9,0.9-0.9l21.3-8.5c0,0,0.7-0.2,1.1-0.2c0.3,0,0.6,0.1,0.6,0.5C34,14.8,34,15,34,15z"></path>
-            <path fill="#b0bec5" d="M23,30.5l-3.4,3.4c0,0-0.1,0.1-0.3,0.1c-0.1,0-0.1,0-0.2,0l1-6L23,30.5z"></path>
-            <path fill="#cfd8dc" d="M29.9,18.2c-0.2-0.2-0.5-0.3-0.7-0.1L16,26c0,0,2.1,5.9,2.4,6.9c0.3,1,0.6,1,0.6,1l1-6l9.8-9.1C30,18.7,30.1,18.4,29.9,18.2z"></path>
-          </svg>
-        </a>
-      </div>
-      <div class="rating-badge">
-        <iframe src="https://yandex.ru/sprav/widget/rating-badge/169055949140?type=award" width="250" height="83" frameborder="0"></iframe>
-      </div>
-      <div class="contact-map">
-        <h3>Наше местоположение</h3>
-        <p>г. Москва, посёлок Минвнешторга, улица Ленина, 47, стр. 2</p>
-        <div class="map-responsive">
-          <iframe
-            src="https://yandex.ru/map-widget/v1/?z=12&ol=biz&oid=169055949140"
-            frameborder="0"
-            allowfullscreen=""
-          ></iframe>
-        </div>
-      </div>
-    </section>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050609">
+<meta name="description" content="Диагностика, ТО и ремонт BMW и MINI в Москве, район Внуково. Сервис «Форсаж-М» работает с BMW с 2013 года. Цены на работы, запись и маршрут до мастерской.">
+<link rel="canonical" href="https://forsage-m.ru/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Автосервис BMW и MINI в Москве — ремонт и ТО | Форсаж-М">
+<meta property="og:description" content="Обслуживаем BMW с 2013 года. Диагностика, плановое ТО и ремонт BMW и MINI. Цены, запись и маршрут до сервиса.">
+<meta property="og:url" content="https://forsage-m.ru/">
+<meta property="og:image" content="https://forsage-m.ru/garage/workshop.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="853">
+<meta property="og:image:alt" content="Ремзона автосервиса Форсаж-М в Москве">
+<link rel="icon" href="mark.svg"><link rel="preload" as="image" href="car.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="manrope-cyrillic-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="manrope-latin-wght-normal.woff2" crossorigin>
+<title>Автосервис BMW и MINI в Москве — ремонт и ТО | Форсаж-М</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Форсаж-М",
+  "telephone": "+74957276652",
+  "email": "welcome@forsage-m.ru",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "RU",
+    "addressLocality": "Москва",
+    "streetAddress": "район Внуково, посёлок Минвнешторга, ул. Ленина, 47, стр. 2"
+  },
+  "sameAs": [
+    "https://vk.com/forsage_m",
+    "https://t.me/sto_forsage_m"
+  ],
+  "@id": "https://forsage-m.ru/#autoservice",
+  "url": "https://forsage-m.ru/",
+  "image": [
+    "https://forsage-m.ru/garage/workshop.jpg",
+    "https://forsage-m.ru/garage/tools.jpg",
+    "https://forsage-m.ru/garage/engine.jpg",
+    "https://forsage-m.ru/garage/diagnostics.jpg"
+  ],
+  "hasMap": "https://yandex.ru/maps/org/169055949140/",
+  "award": "Яндекс Карты — Хорошее место 2026",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 55.633067,
+    "longitude": 37.249871
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "https://schema.org/Tuesday",
+        "https://schema.org/Wednesday",
+        "https://schema.org/Thursday",
+        "https://schema.org/Friday",
+        "https://schema.org/Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Компьютерная диагностика BMW и MINI",
+        "@id": "https://forsage-m.ru/uslugi/diagnostika/#service",
+        "url": "https://forsage-m.ru/uslugi/diagnostika/"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Ремонт двигателя BMW и MINI",
+        "@id": "https://forsage-m.ru/uslugi/remont-dvigatelya/#service",
+        "url": "https://forsage-m.ru/uslugi/remont-dvigatelya/"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Ремонт подвески BMW и MINI",
+        "@id": "https://forsage-m.ru/uslugi/remont-podveski/#service",
+        "url": "https://forsage-m.ru/uslugi/remont-podveski/"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Ремонт тормозной системы BMW и MINI",
+        "@id": "https://forsage-m.ru/uslugi/remont-tormozov/#service",
+        "url": "https://forsage-m.ru/uslugi/remont-tormozov/"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Техническое обслуживание BMW и MINI",
+        "@id": "https://forsage-m.ru/uslugi/tehnicheskoe-obsluzhivanie/#service",
+        "url": "https://forsage-m.ru/uslugi/tehnicheskoe-obsluzhivanie/"
+      }
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "Москва"
+  }
+}
+</script>
+<link rel="stylesheet" href="style.css"></head><body data-calculator="off"><script>
+document.documentElement.classList.add("js");
+if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.body.classList.add("starting");
+  window.introLimit=setTimeout(()=>document.body.classList.remove("starting"),1650);
+}
+</script>
+<header><a class="logo" href="#home"><i></i>ФОРСАЖ<span>-М</span></a><nav id="nav" aria-label="Разделы сайта"><a href="#service">Услуги</a><a href="#garage">О нас</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a></nav><button id="mute" aria-label="Выключить звук" hidden><i class="waves"><s></s><s></s><s></s><s></s><s></s></i></button><a class="tel" href="tel:+74957276652" aria-label="Позвонить в Форсаж-М, +7 495 727-66-52"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M7.7 3H4.8C3.5 3 2.7 4.1 3 6c1.3 7.9 7.1 13.7 15 15 1.9.3 3-.5 3-1.8v-3l-5-2.1-2.2 2.3a16.9 16.9 0 0 1-6.2-6.2L10 8Z"/></svg><span>+7 495 727-66-52</span></a><a class="headbook book" href="https://yandex.ru/business/widget/request/company/169055949140">Записаться <b>→</b></a><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button></header>
+<main id="home"><section class="hero"><div class="photo"><canvas id="film" aria-hidden="true"></canvas></div><button id="startSound">Включить звук</button><button id="skip">Пропустить <span>→</span></button>
+<div class="copy"><div class="tag"><em></em> МОСКВА &nbsp; / &nbsp; ФОРСАЖ-М</div>
+<h1>Сервис <br>BMW и MINI</h1><p>Диагностика, обслуживание и ремонт<br>по регламентам производителя.<br>Гарантия на выполненные работы.</p>
+<div class="heroActions"><a class="blue book" href="https://yandex.ru/business/widget/request/company/169055949140">Записаться на сервис</a><a class="route" href="https://yandex.ru/maps/213/moscow/?mode=routes&amp;rtext=~55.633067%2C37.249871&amp;rtt=auto&amp;ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D169055949140" target="_blank" rel="noopener" aria-label="Как добраться до Форсаж-М на Яндекс Картах"><svg width="18" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="10" r="2.65"/><path d="M19.5 10c0 5.1-7.5 12-7.5 12S4.5 15.1 4.5 10a7.5 7.5 0 1 1 15 0Z"/></svg>Как добраться</a></div></div>
+<div class="herofoot"><a href="#tour" class="down" aria-label="Выбрать услугу на модели BMW"><b>↓</b> <span>ВЫБРАТЬ УЗЕЛ</span></a><button id="audio" aria-pressed="false"><i><s></s><s></s><s></s><s></s><s></s></i><span>Звук выкл.</span></button><button id="again"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg> Смотреть снова</button><div class="carname">BMW M3 Competition <small>(G80)</small></div></div></section>
+<section id="tour" aria-labelledby="tourTitle">
+<div class="blueprint"></div>
+<div class="tourHeading">
+<div><div class="tag"><em></em> BMW M3 COMPETITION (G80)</div>
+<h2 id="tourTitle">Выберите узел</h2></div>
+<button class="toMaintenance" data-part="4">Плановое ТО <b aria-hidden="true">→</b></button></div>
+<div class="carView hologram">
+<span role="status" class="loadStatus"></span>
+<canvas id="platform" aria-hidden="true"></canvas>
+<canvas id="solid" aria-hidden="true"></canvas><canvas id="shell" aria-label="BMW M3 Competition (G80). Для вращения потяните по горизонтали или используйте стрелки."></canvas>
+<button data-part="1">Двигатель <b aria-hidden="true">→</b></button>
+<button data-part="0">Диагностика <b aria-hidden="true">→</b></button>
+<button data-part="3">Тормоза <b aria-hidden="true">→</b></button>
+<button data-part="2">Подвеска <b aria-hidden="true">→</b></button>
+</div>
+<div class="rotateCar"><button id="turnLeft" aria-label="Повернуть автомобиль влево">←</button><div id="bodyModes" class="switches"><button aria-pressed="true" data-surface="1">Голограмма</button><button aria-pressed="false" data-surface="0">Кузов</button></div><button id="turnRight" aria-label="Повернуть автомобиль вправо">→</button><button id="bodyExpand" class="enlarge" title="На весь экран" aria-label="Рассмотреть кузов на весь экран"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+</section>
+<section id="service" aria-label="Услуги сервиса">
+<div class="workshop">
+<div class="rail" aria-label="Выбор услуги">
+<button data-go="0" aria-pressed="true"><small>01</small>Диагностика</button>
+<button data-go="1" aria-pressed="false"><small>02</small>Двигатель</button>
+<button data-go="2" aria-pressed="false"><small>03</small>Подвеска</button>
+<button data-go="3" aria-pressed="false"><small>04</small>Тормоза</button>
+<button data-go="4" aria-pressed="false"><small>05</small>ТО</button>
+</div>
+<div class="deck">
+<div class="notes">
+<div class="tag"><em></em><span id="category">ЭЛЕКТРОНИКА</span></div>
+<article id="scan"><h2><a href="uslugi/diagnostika/">Компьютерная <br>диагностика</a></h2>
+<p>Горит Check Engine или появилось предупреждение на панели? Прочитаем коды ошибок, проверим параметры и объясним, что нужно исправить.</p>
+<div class="facts"><span>Блоки управления</span><span>Коды ошибок</span></div>
+</article>
+<article id="engine"><h2><a href="uslugi/remont-dvigatelya/">Ремонт <br>двигателя</a></h2><p>Если мотор троит, теряет тягу или расходует масло, выясним причину. Согласуем объём работ и список деталей до начала ремонта.</p>
+<div class="facts"><span>Потеря мощности</span><span>Расход масла</span></div></article>
+<article id="suspension"><h2><a href="uslugi/remont-podveski/">Ремонт <br>подвески</a></h2><p>Найдём источник стука на неровностях. Проверим амортизаторы, опоры, рычаги и сайлентблоки. Покажем, где есть люфт.</p>
+<div class="facts"><span>Стук на кочках</span><span>Вибрация</span></div></article>
+<article id="brakes"><h2><a href="uslugi/remont-tormozov/">Тормозная <br>система</a></h2><p>Замерим толщину дисков и остаток колодок. Проверим работу суппортов и состояние тормозной жидкости.</p>
+<div class="facts"><span>Биение при торможении</span><span>Скрип</span></div></article>
+<article id="filter"><h2><a href="uslugi/tehnicheskoe-obsluzhivanie/">Замена масла <br>и фильтров</a></h2><p>Уточним модификацию двигателя, подберём масло по допуску и заменим фильтр. Проверим, какие ещё работы нужны по пробегу.</p>
+<div class="facts"><span>Плановое ТО</span><span>Подбор расходников</span></div></article>
+<div class="offer"><button id="bookService" class="book">Записаться</button><button id="addWork" hidden>Добавить в расчёт</button><strong id="unitPrice">от 1 500 ₽</strong></div>
+</div>
+<div class="viewport">
+<div class="blueprint"></div>
+<div class="modelhead"><a href="#tour" class="backCar" aria-label="Вернуться к модели BMW" title="Вернуться к автомобилю">↑ <span id="modelName">BMW M3 G80</span></a><span id="modelMode">ДЕМО</span></div>
+<div id="visual"><canvas id="diagnosticScan" aria-label="Пример последовательности опроса электронных блоков"></canvas><canvas id="model" hidden aria-label="Объёмный узел. Вращайте по горизонтали"></canvas></div>
+<div class="readout" id="reading"></div>
+<div id="enginePanel" hidden><div id="engineModes" class="switches"><button data-mode="0" aria-pressed="true">В сборе</button><button data-mode="1" aria-pressed="false">Без крышки</button><button data-mode="2" aria-pressed="false">Механика</button></div><button id="engineExpand" class="enlarge" title="На весь экран" aria-label="Рассмотреть двигатель на весь экран"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+<button id="partExpand" class="enlarge" title="На весь экран" aria-label="Рассмотреть узел на весь экран" hidden><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+<div id="travel" hidden><input id="partTravel" type="range" aria-label="Разборка тормозного узла" min="0" max="1000" step="1" value="0"></div>
+</div>
+</div>
+<div class="tools">
+<button id="action"><i></i><span>Начать проверку</span></button>
+<div class="spin"><button id="left" aria-label="Повернуть влево">←</button><span>Вращайте модель</span><button id="right" aria-label="Повернуть вправо">→</button></div>
+<div class="examples">Демонстрация без подключения к авто</div>
+<button class="next" id="nextService">Далее <b>↓</b></button>
+</div>
+</div></section>
+<section id="garage" aria-label="О сервисе">
+ <div id="garageStage" role="region" aria-roledescription="галерея" aria-label="Фотографии мастерской">
+  <div id="garagePictures">
+   <img src="garage/workshop.jpg" width="1280" height="853" alt="BMW на подъёмниках в мастерской «Форсаж-М»" loading="lazy" decoding="async" class="current">
+   <img src="garage/tools.jpg" width="1280" height="575" alt="Стенд с ключами и головками в мастерской" loading="lazy" decoding="async" aria-hidden="true">
+   <img src="garage/engine.jpg" width="575" height="1280" alt="Двигатель и коробка передач, снятые с автомобиля" loading="lazy" decoding="async" aria-hidden="true">
+   <img src="garage/diagnostics.jpg" width="575" height="1280" alt="Мобильная стойка с диагностическим ноутбуком" loading="lazy" decoding="async" aria-hidden="true">
   </div>
-
-    
-    <hr>
-    <!-- Услуги -->
-    <section>
-      <h2>Услуги</h2>
-      <div class="services-grid">
-        <div class="service-card">
-          <img src="assets/img/icon-diagnostics.png" alt="Диагностика">
-          <h3>Диагностика и ТО</h3>
-          <p>Полная проверка всех систем BMW и MINI.</p>
-        </div>
-        <div class="service-card">
-          <img src="assets/img/icon-engine.png" alt="Ремонт">
-          <h3>Ремонт ходовой и двигателя</h3>
-          <p>Качественный ремонт с применением оригинальных деталей.</p>
-        </div>
-        <div class="service-card">
-          <img src="assets/img/icon-oil.png" alt="Замена масла">
-          <h3>Замена масла и фильтров</h3>
-          <p>Быстро и аккуратно, с проверкой всех систем.</p>
-        </div>
-      </div>
-    </section>
-    <hr>
-    <!-- Цены -->
-    <section>
-      <h2>Цены на популярные услуги</h2>
-      <div class="price-cards">
-        <div class="price-card">
-          <h4>Замена масла</h4>
-          <p class="price">от 1 700 ₽</p>
-        </div>
-        <div class="price-card">
-          <h4>Диагностика</h4>
-          <p class="price">от 1 500 ₽</p>
-        </div>
-        <div class="price-card">
-          <h4>Ремонт тормозов</h4>
-          <p class="price">от 3 000 ₽</p>
-        </div>
-        <div class="price-card">
-          <h4>Компьютерная диагностика</h4>
-          <p class="price">от 1 500 ₽</p>
-        </div>
-      </div>
-    </section>
-    <hr>
-    <!-- Записаться -->
-    <section id="reserve">
-      <h2>Записаться онлайн</h2>
-      <div class="center-button">
-      <a href="https://yandex.ru/business/widget/request/company/169055949140" class="btn-primary">Записаться на консультацию</a>
-      </div>
-      <form
-          class="contact-form"
-          action="https://formspree.io/f/movlqvbn"
-          method="POST">
-          <input type="hidden" name="_subject" value="Заявка с сайта Forsage-M">
-          <input type="text" name="full_name" placeholder="Ваше имя" required>
-          <input type="text" name="license_plate" placeholder="Госномер" required>
-          <input type="text" name="vin" placeholder="VIN" required>
-          <input type="text" name="contact" placeholder="E-mail или номер телефона" required pattern="^((\+7|7|8)?[0-9]{10}|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})$" title="Введите email или номер телефона">
-          <textarea name="message" placeholder="Сообщение" required></textarea>
-          <button class="btn-primary" type="submit">Отправить заявку</button>
-      </form>
-    </section> 
-    <hr>
-    
-    <!-- Карта 
-    <section id="map">
-      <h2>Наше местоположение</h2>
-      <p>г. Москва, посёлок Минвнешторга, улица Ленина, 47, стр. 2</p>
-      <div class="map-container">
-        <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A3ce73058779d6c9628591d6daaf4cf6992a287d976c6ce82c88180a91e2ac6ee&amp;source=constructor" width="640" height="480" frameborder="0"></iframe>
-      </div>
-    </section>  -->
-  </main>
-
-  <!-- Чат-бот -->
-  <div id="chatbot-container">
-    <div id="chat-toggle">
-      💬
-    </div>
-    <div id="chat-body">
-      <div id="chat-header">Чат с Forsage-M</div>
-      <div id="chat-messages"></div>
-      <div id="chat-buttons"></div>
-      <input type="text" id="user-input" placeholder="Задайте вопрос..." />
-    </div>
+  <video id="handover" hidden aria-hidden="true" muted playsinline disablepictureinpicture preload="auto" data-clip="garage/return.mp4"></video>
+  <button id="openPhoto" aria-label="Открыть фото на весь экран" title="На весь экран"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+  <div id="about" class="photoCaption" aria-live="polite" aria-atomic="true">
+   <div class="tag"><em></em>ФОРСАЖ-М &nbsp; / &nbsp; МОСКВА</div>
+   <h2 id="garageHeading">В нашей мастерской</h2>
+   <p id="garageText">Специализируемся на BMW с 2013 года. Также обслуживаем MINI.</p>
   </div>
-  
-  <footer>&copy; Forsage-M, 2013-2026</footer>
+  <div id="filmstrip" role="group" aria-label="Выбрать фотографию">
+   <button aria-label="Ремзона" aria-pressed="true"><img src="garage/workshop.jpg" alt="" loading="lazy"></button>
+   <button aria-label="Инструмент" aria-pressed="false"><img src="garage/tools.jpg" alt="" loading="lazy"></button>
+   <button aria-label="Двигатель и коробка передач" aria-pressed="false"><img src="garage/engine.jpg" alt="" loading="lazy"></button>
+   <button aria-label="Пост диагностики" aria-pressed="false"><img src="garage/diagnostics.jpg" alt="" loading="lazy"></button>
+  </div>
+ </div>
+ <div id="reputation">
+  <a class="award" href="https://yandex.ru/maps/org/169055949140/" rel="noopener" target="_blank">
+   <img src="garage/award.png" alt="" width="779" height="918" loading="lazy" decoding="async">
+   <span><strong>Хорошее место 2026</strong><small>Награда Яндекс Карт</small></span>
+  </a>
+  <a class="mapScore" href="https://yandex.ru/maps/org/169055949140/reviews/" rel="noopener" target="_blank" aria-label="5 из 5 на Яндекс Картах, 178 оценок и 71 отзыв на 14 декабря 2026 года">
+   <span class="ratingLine"><strong>5,0</strong><span aria-hidden="true">★★★★★</span></span>
+   <small>178 оценок · 71 отзыв · <time datetime="2026-12-14">14.12.2026</time></small>
+  </a>
+  <a class="readReviews" href="https://yandex.ru/maps/org/169055949140/reviews/" rel="noopener" target="_blank">Читать отзывы на Яндексе</a>
+ </div>
+</section>
+<section id="prices" class="block">
+<div id="priceGuide">
+<div class="priceIntro"><div class="tag"><em></em>ФОРСАЖ-М &nbsp; / &nbsp; МОСКВА</div>
+<h2>Стоимость <br>работ</h2><p>Выберите услугу, чтобы узнать, что входит в работу. Запчасти и расходные материалы оплачиваются отдельно.</p>
+<a class="blue book" href="https://yandex.ru/business/widget/request/company/169055949140">Записаться на сервис</a></div>
+<dl class="priceList" aria-label="Цены на услуги автосервиса">
+<div><dt><a href="uslugi/tehnicheskoe-obsluzhivanie/">Замена масла</a></dt><dd>от 1 700 ₽</dd></div>
+<div><dt><a href="uslugi/diagnostika/">Диагностика</a></dt><dd>от 1 500 ₽</dd></div>
+<div><dt><a href="uslugi/diagnostika/">Компьютерная диагностика</a></dt><dd>от 1 500 ₽</dd></div>
+<div><dt><a href="uslugi/remont-tormozov/">Ремонт тормозов</a></dt><dd>от 3 000 ₽</dd></div>
+<div><dt><a href="uslugi/remont-podveski/">Ремонт подвески</a></dt><dd>По запросу</dd></div>
+<div><dt><a href="uslugi/remont-dvigatelya/">Ремонт двигателя</a></dt><dd>По запросу</dd></div>
+</dl></div>
+<div id="calculator" hidden><div class="tag"><em></em>СТОИМОСТЬ РАБОТ</div><h2>Расчёт обслуживания</h2>
+<div class="grid">
+<div class="pick"><div class="vehicle"><div class="makes"><button aria-pressed="true">BMW</button><button aria-pressed="false">MINI</button></div><input id="vehicle" maxlength="75" placeholder="Модель, например X3 G01" aria-label="Модель и кузов"></div>
+<div id="jobs"></div></div>
+<aside><div class="ticket"><div class="ticket-top"><span id="carText">BMW</span><span id="totalItems"></span></div>
+<div id="receipt" aria-live="polite"></div>
+<div id="cost"><span>Итого за работы</span><strong id="sum"></strong></div>
+<p id="note"></p>
+<a class="blue book" href="https://yandex.ru/business/widget/request/company/169055949140">Записаться на сервис <b>→</b></a>
+<button id="clear">Очистить расчёт</button></div></aside>
+</div></div></section>
+<section class="block questions" id="faq"><div><div class="tag"><em></em>ПЕРЕД ВИЗИТОМ</div><h2>Частые <br>вопросы</h2></div>
+<div>
+<details><summary>Вы обслуживаете только М-серию?</summary><p>Обслуживаем и ремонтируем БМВ разных серий, а также автомобили MINI. Наши мастера много лет работают с обеими марками и регулярно проходят обучение. На сайте узлы показаны на примере BMW M3. При записи укажите свою модель, год выпуска и двигатель.</p></details>
+<details><summary>Как узнать точную стоимость?</summary><p>В прайсе указана начальная стоимость работ. Итоговая цена зависит от модели автомобиля и объёма ремонта. Для подбора деталей мастер может уточнить VIN, а для оценки ремонта потребуется осмотр.</p></details>
+<details><summary>Что делать, если я не знаю причину неисправности?</summary><p>Выберите «Диагностика» или позвоните нам. Опишите, когда проявляется неисправность — при холодном запуске, на ходу или при торможении. Если на панели появилось сообщение, пригодится его фотография.</p></details>
+<details><summary>Есть ли гарантия на ремонт?</summary><p>На выполненные работы действует гарантия. Срок и условия для конкретной работы уточните у мастера при согласовании ремонта.</p></details>
+<details><summary>Как доехать и где припарковаться?</summary><p>У мастерской есть парковка. Мы находимся в районе Внуково, в посёлке Минвнешторга. Если едете из Солнцева или Ново-Переделкина, выберите <a href="#contact">«Как добраться»</a> в контактах. Яндекс Карты построят маршрут до ул. Ленина, 47, стр. 2 с учётом пробок.</p></details>
+<details><summary>Как подтвердить запись?</summary><p>Позвоните, напишите нам в Telegram или оставьте заявку через Яндекс. Дату и время визита согласуйте с мастером.</p></details>
+</div></section>
+<section id="contact">
+<div id="tail"><img src="rear.webp" alt="BMW M3, вид сзади" width="1672" height="941" decoding="async" loading="lazy"><i></i></div>
+<div id="reserve" class="contactText"><div class="tag"><em></em>ФОРСАЖ-М &nbsp; / &nbsp; МОСКВА</div><h2>Ждём вас<br>в сервисе</h2>
+<a class="bigphone" href="tel:+74957276652">+7 495 727-66-52</a>
+<div class="visit" id="contacts">
+<div class="when"><div id="openStatus" hidden></div>
+<span>Вт–сб, 10:00–20:00 · Москва</span>
+<span>Воскресенье и понедельник — выходные</span></div>
+<address id="map"><a href="https://yandex.ru/maps/org/169055949140/" target="_blank" rel="noopener">Москва, район Внуково, посёлок Минвнешторга,<br>ул. Ленина, 47, стр. 2</a></address>
+</div>
+<a class="blue book" href="https://yandex.ru/business/widget/request/company/169055949140">Записаться <b>→</b></a>
+<a class="route" href="https://yandex.ru/maps/213/moscow/?mode=routes&amp;rtext=~55.633067%2C37.249871&amp;rtt=auto&amp;ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D169055949140" target="_blank" rel="noopener" aria-label="Как добраться до Форсаж-М на Яндекс Картах"><svg width="18" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="10" r="2.65"/><path d="M19.5 10c0 5.1-7.5 12-7.5 12S4.5 15.1 4.5 10a7.5 7.5 0 1 1 15 0Z"/></svg>Как добраться</a>
+</div></section>
+<footer><div class="footerBrand">
+<a class="logo" href="#home"><i></i>ФОРСАЖ<span>-М</span></a>
+<a class="copyright" href="credits.html" title="Авторские права" aria-label="© Forsage-M, 2013-2026 — авторские права">&copy; Forsage-M, 2013-2026</a>
+</div>
+<a href="mailto:welcome@forsage-m.ru">welcome@forsage-m.ru</a>
+<a href="https://t.me/sto_forsage_m" target="_blank" rel="noopener">Telegram</a>
+<a href="https://vk.com/forsage_m" target="_blank" rel="noopener">ВКонтакте</a><a href="#home" class="toTop">Наверх ↑</a></footer>
+</main>
+<dialog aria-labelledby="title"><button id="close" aria-label="Закрыть">×</button><div class="tag"><em></em>ФОРСАЖ-М</div><h3 id="title">Запись на сервис</h3><p id="details"></p>
+<a id="tg" href="https://t.me/sto_forsage_m" target="_blank" rel="noopener">Написать в Telegram <b>→</b></a>
+<a href="tel:+74957276652">+7 495 727-66-52 <b>→</b></a>
+<a href="https://yandex.ru/business/widget/request/company/169055949140" target="_blank" rel="noopener">Запись через Яндекс <b>→</b></a>
+<button id="copyText">Скопировать текст заявки</button><small>Для записи подтвердите время с мастером.</small></dialog>
+<dialog id="explorer" aria-labelledby="fullTitle">
+<div class="fullHead"><span id="fullTitle"></span><button id="exitView" aria-label="Закрыть просмотр">×</button></div>
+<div id="detailStage">
+<div id="layers" hidden role="group" aria-label="Показать узел под кузовом">
+<button data-layer="1" aria-pressed="false">Двигатель</button>
+<button data-layer="2" aria-pressed="false">Подвеска</button>
+<button data-layer="3" aria-pressed="false">Тормоза</button>
+</div>
+</div>
+<div id="detailModes"></div>
+<div class="fullControls"><button id="minus" aria-label="Уменьшить">−</button><button id="frontView">Спереди</button><button id="resetView">Сбросить вид</button><button id="plus" aria-label="Увеличить">+</button><button id="bigPlay">Запустить</button></div>
+</dialog>
+<dialog id="photoViewer" aria-labelledby="photoTitle">
+ <div class="fullHead"><span id="photoTitle"></span><button id="closePhoto" aria-label="Закрыть фотографию" autofocus>×</button></div>
+ <div id="fullPhoto"><img alt=""></div>
+ <div class="albumTools">
+  <button id="prevPhoto" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button>
+  <span id="photoCount" aria-live="polite"></span>
+  <button id="nextPhoto" aria-label="Следующее фото"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button>
+ </div>
+</dialog>
 
-  <script src="assets/js/slider.js"></script>
-  <script src="assets/js/main.js"></script>
-</body>
-</html>
+<script src="film.js"></script><script src="main.js"></script><script src="drive.js"></script><script src="visit.js"></script><script defer fetchpriority="low" src="scenes.js" onerror="document.documentElement.classList.remove('js')"></script></body></html>
