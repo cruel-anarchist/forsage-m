@@ -131,6 +131,6 @@ reduced.addEventListener('change',()=>{if(reduced.matches)abort()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)abort()});
 new ResizeObserver(resize).observe(el);
 if(!playing)finish();
-car.onload=prepare;car.onerror=()=>{finish();again.hidden=true};car.src='car.webp';
+car.onload=prepare;car.onerror=()=>{finish();again.hidden=true};car.src='car.webp?v=10f198e46149';
 setTimeout(()=>{if(!ready)abort()},1500)
 })();
