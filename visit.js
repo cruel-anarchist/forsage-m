@@ -93,11 +93,11 @@ function moscowHours(date) {
 // of the tour. A direct visit to the gallery always opens the real photos.
 (()=>{
  const wall=document.getElementById('garageStage'),video=document.getElementById('handover');
- const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- if(reduced.matches||navigator.connection?.saveData||location.hash==='#garage'||!video.canPlayType('video/mp4'))return;
+ const reduced=window.forsageMotion;
+ if(navigator.connection?.saveData||location.hash==='#garage'||!video.canPlayType('video/mp4'))return;
  let active=false,done=false;
  const near=new IntersectionObserver(([entry])=>{
-   if(entry.isIntersecting&&entry.boundingClientRect.top>0){
+   if(!done&&!reduced.matches&&entry.isIntersecting&&entry.boundingClientRect.top>0){
      near.disconnect();video.src=video.dataset.clip;video.load()
    }
  },{rootMargin:'0px 0px 135% 0px'});
@@ -107,10 +107,10 @@ function moscowHours(date) {
    video.removeAttribute('src');video.load();
    wall.removeEventListener('revealphoto',finish);
    document.removeEventListener('visibilitychange',finish);
-   reduced.removeEventListener('change',finish)
+   reduced.removeEventListener('change',observe)
  }
  const screen=new IntersectionObserver(([entry])=>{
-   if(done)return;
+   if(done||reduced.matches)return;
    if(!entry.isIntersecting){if(active)finish();return}
    if(active||entry.intersectionRatio<.22)return;
    if(location.hash==='#garage'||entry.boundingClientRect.top<0||video.readyState<2||document.hidden)return finish();
@@ -123,6 +123,15 @@ function moscowHours(date) {
  video.addEventListener('playing',()=>{if(!done)video.classList.add('running')},{once:true});
  wall.addEventListener('revealphoto',finish);
  document.addEventListener('visibilitychange',finish);
- reduced.addEventListener('change',finish);
- near.observe(wall);screen.observe(wall)
+ function observe(){
+   if(reduced.matches){
+     near.disconnect();screen.disconnect();
+     if(active)finish();
+   }else if(!done){
+     if(!video.hasAttribute('src'))near.observe(wall);
+     screen.observe(wall);
+   }
+ }
+ reduced.addEventListener('change',observe);
+ observe()
 })();

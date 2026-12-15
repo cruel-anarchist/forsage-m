@@ -1,5 +1,17 @@
 (()=>{
 const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)];
+const reduced=window.forsageMotion;
+const switches=all('.motionToggle');
+function syncMotion(){
+ for(const button of switches){
+  button.setAttribute('aria-checked',String(!reduced.matches));
+  button.title=reduced.matches?'Включить анимации':'Выключить анимации';
+  button.hidden=false;
+ }
+}
+for(const button of switches)button.addEventListener('click',reduced.toggle);
+reduced.addEventListener('change',syncMotion);
+syncMotion();
 const jobs=[['Компьютерная диагностика',1500],['Ремонт двигателя',0],['Ремонт подвески',0],['Ремонт тормозов',3000],['Замена масла',1700],['Диагностика',1500]];
 const price=x=>x?'от '+x.toLocaleString('ru-RU')+' ₽':'По запросу';
 // The price list is the default. Set data-calculator="on" in index.html to restore the estimator.
@@ -41,7 +53,7 @@ update();
 const menu=$('#menu'),header=$('header');
 function toggle(open){header.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
 menu.onclick=()=>toggle(!header.classList.contains('open'));
-document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
+document.addEventListener('click',e=>{if(!menu.contains(e.target)&&!e.target.closest('nav .motionToggle'))toggle(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
 const dlg=$('dialog');
 all('.book').forEach(b=>b.onclick=event=>{
@@ -73,7 +85,7 @@ for(const a of all('a[href^="#"]')){
    e.preventDefault();
    if(location.hash!==a.hash)history.pushState(null,'',a.hash);
    let close=Math.abs(el.getBoundingClientRect().top)<innerHeight*1.5;
-   el.scrollIntoView({behavior:close&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'instant'})
+   el.scrollIntoView({behavior:close&&!reduced.matches?'smooth':'instant'})
  })
 }
 function nav(){

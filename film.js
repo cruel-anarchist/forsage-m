@@ -2,7 +2,7 @@
 // exposure are timed independently in its 1672 x 941 reference space.
 (()=>{
 const el=document.querySelector('#film'),g=el.getContext('2d',{alpha:false}),car=new Image(),body=document.body;
-const skip=document.querySelector('#skip'),again=document.querySelector('#again'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const skip=document.querySelector('#skip'),again=document.querySelector('#again'),reduced=window.forsageMotion;
 const clamp=x=>Math.min(1,Math.max(0,x)),smooth=x=>clamp(x)**2*(3-2*clamp(x)),lerp=(a,b,x)=>a+(b-a)*x;
 let replay=false;
 let W,H,scale,anim,started=0,ready=false,playing=!reduced.matches&&!location.hash&&!scrollY,post=0;
